@@ -1,5 +1,5 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.5",
   "url": "https://raw.githubusercontent.com/hedabc/cable-update/main/cable-latest.apk",
-  "notes": "重构界面"
+  "notes": "修复历史记录页"
 }
