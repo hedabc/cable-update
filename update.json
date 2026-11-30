@@ -1,5 +1,5 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "url": "https://raw.githubusercontent.com/hedabc/cable-update/main/cable-latest.apk",
-  "notes": "2.0.8"
+  "notes": "修复单相下多根并联算法，修复部分文案歧义"
 }
